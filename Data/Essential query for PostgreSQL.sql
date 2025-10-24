@@ -8,18 +8,25 @@ CREATE TABLE tb_sales(sale_id serial not null,
 	unit_price float not null, 
 	total float not null, 
 	date_load timestamp default now(),
+	mandatory_sale_id varchar(100) not null unique, --adding new field to identify where the sale is comming.
+	period_target int not null, --adding new field to specify target period whose sale will by apply
+	category varchar(35),
 	primary key (sale_id));
 
-CREATE TABLE tb_goals(id_goal serial,
-	period_goal int, 
-	zone_goal varchar(5), 
-	goal float,
-	primary key (id_goal));
+--Updating field name "goals"  by "target" for a better context.
+CREATE TABLE tb_target(id_target serial,
+	period_target int, 
+	zone_target varchar(5), 
+	target float,
+	target_folio varchar(20),
+	primary key (id_target));
 
 CREATE TABLE tb_sale_resume(id_resume serial, 
 	zone_code varchar(5),
 	total_cover float,
-	goal_completed BOOL,
+	target_completed BOOL,
 	updated_on timestamp DEFAULT now(),
 	period_goal int,
 	primary key(id_resume));
+
+Select count(*) from tb_sales

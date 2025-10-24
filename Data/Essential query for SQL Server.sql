@@ -10,59 +10,58 @@ INSERT INTO tb_zone(name_zone, code) VALUES('ZONE 1','Z01');
 INSERT INTO tb_zone(name_zone, code) VALUES('ZONE 2','Z02');
 INSERT INTO tb_zone(name_zone, code) VALUES('ZONE 3','Z03');
 
-CREATE TABLE tb_product(id_product INTEGER IDENTITY(1,1) PRIMARY KEY, name_product VARCHAR(50) NOT NULL UNIQUE, category VARCHAR(35), unit_price NUMERIC(10,3) NOT NULL);
 
-INSERT INTO tb_product (name_product, category, unit_price)
-VALUES
-('15" Ultra-slim Laptop', 'Electronics', 1250.50),
-('Ergonomic Wireless Mouse', 'Computer Accessories', 25.99),
-('Backlit Mechanical Keyboard', 'Computer Accessories', 89.90),
-('27" 4K Monitor', 'Electronics', 350.00),
-('Noise-cancelling Headphones', 'Electronics', 199.99),
-('Professional USB Microphone', 'Computer Accessories', 75.50),
-('2TB External Hard Drive', 'Storage', 95.00),
-('20000mAh Portable Charger', 'Mobile Accessories', 45.75),
-('15" Laptop Sleeve', 'Computer Accessories', 20.00),
-('1080p HD Webcam', 'Computer Accessories', 60.25),
-('Basic Cotton T-shirt', 'Apparel', 15.00),
-('Slim Fit Denim Pants', 'Apparel', 49.99),
-('Sports Sneakers', 'Footwear', 85.50),
-('Waterproof Jacket', 'Apparel', 75.00),
-('Sport Wristwatch', 'Fashion Accessories', 120.00),
-('Polarized Sunglasses', 'Fashion Accessories', 35.50),
-('Laptop Backpack', 'Fashion Accessories', 40.00),
-('Leather Belt', 'Fashion Accessories', 25.00),
-('Baseball Cap', 'Apparel', 12.50),
-('Wool Scarf', 'Fashion Accessories', 18.00),
-('Italian Cookbook', 'Books', 22.50),
-('Historical Fiction Novel', 'Books', 18.99),
-('Set of 12 Colored Pencils', 'Stationery', 10.50),
-('Large Spiral Notebook', 'Stationery', 5.25),
-('2026 Planner', 'Stationery', 8.99),
-('Black Gel Pen', 'Stationery', 2.00),
-('Stainless Steel Scissors', 'Stationery', 4.75),
-('Black Permanent Marker', 'Stationery', 1.50),
-('Yellow Highlighter', 'Stationery', 1.25),
-('Glue Stick', 'Stationery', 3.00),
-('5-piece Cookware Set', 'Home & Kitchen', 150.00),
-('Programmable Coffee Maker', 'Home & Kitchen', 65.90),
-('High-power Blender', 'Home & Kitchen', 99.99),
-('Queen Bed Sheet Set', 'Home & Decor', 45.00),
-('Cotton Bath Towel', 'Home & Decor', 10.00),
-('Cordless Vacuum Cleaner', 'Appliances', 180.50),
-('LED Desk Lamp', 'Home & Decor', 30.25),
-('Microfiber Blanket', 'Home & Decor', 25.00),
-('2-slice Toaster', 'Home & Kitchen', 28.50),
-('Steam Iron', 'Appliances', 42.00),
-('Chamomile Shampoo 500ml', 'Personal Care', 8.90),
-('Coconut Conditioner 500ml', 'Personal Care', 9.50),
-('Liquid Hand Soap', 'Personal Care', 4.25),
-('Hydrating Face Cream', 'Personal Care', 15.75),
-('Electric Toothbrush', 'Personal Care', 55.00),
-('Whitening Toothpaste', 'Personal Care', 6.50),
-('SPF 50 Sunscreen', 'Personal Care', 12.00),
-('Antiperspirant Deodorant', 'Personal Care', 5.75),
-('Fresh Cologne 100ml', 'Personal Care', 25.00),
-('4-roll Toilet Paper', 'Household Cleaning', 4.99);
+CREATE TABLE tb_product(id_product INTEGER IDENTITY(1,1) PRIMARY KEY, name_product VARCHAR(50) NOT NULL UNIQUE, category VARCHAR(35), unit_price NUMERIC(10,3) NOT NULL, code VARCHAR(5));
+
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Wireless Mouse', 'Electronics', 25.990, 'A001');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Bluetooth Speaker', 'Electronics', 45.500, 'A002');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('USB-C Cable', 'Accessories', 9.990, 'A003');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Laptop Stand', 'Office', 29.990, 'A004');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Gaming Keyboard', 'Electronics', 59.990, 'A005');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Noise Cancelling Headphones', 'Electronics', 89.990, 'A006');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Smartphone Tripod', 'Photography', 19.990, 'A007');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Portable SSD 1TB', 'Storage', 109.990, 'A008');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('HDMI Adapter', 'Accessories', 12.990, 'A009');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Wireless Charger', 'Electronics', 22.990, 'A010');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('LED Desk Lamp', 'Office', 34.990, 'A011');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Fitness Tracker', 'Wearables', 49.990, 'A012');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Smartwatch', 'Wearables', 129.990, 'A013');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Action Camera', 'Photography', 199.990, 'A014');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Laptop Backpack', 'Accessories', 39.990, 'A015');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Ergonomic Chair', 'Office', 149.990, 'A016');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Webcam HD', 'Electronics', 39.990, 'A017');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Graphic Tablet', 'Design', 89.990, 'A018');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Monitor 24"', 'Electronics', 159.990, 'A019');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Mechanical Pencil', 'Stationery', 3.990, 'A020');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Notebook A5', 'Stationery', 5.990, 'A021');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Ink Cartridge', 'Office', 17.990, 'A022');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Photo Paper Pack', 'Photography', 14.990, 'A023');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Wireless Earbuds', 'Electronics', 69.990, 'A024');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Smartphone Holder', 'Accessories', 11.990, 'A025');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Power Bank 10000mAh', 'Electronics', 29.990, 'A026');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Laptop Cooling Pad', 'Accessories', 24.990, 'A027');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Digital Thermometer', 'Health', 15.990, 'A028');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Electric Toothbrush', 'Health', 39.990, 'A029');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Hair Dryer', 'Personal Care', 49.990, 'A030');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Shaving Kit', 'Personal Care', 34.990, 'A031');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Water Bottle 1L', 'Outdoor', 9.990, 'A032');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Camping Lantern', 'Outdoor', 19.990, 'A033');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Yoga Mat', 'Fitness', 24.990, 'A034');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Resistance Bands', 'Fitness', 14.990, 'A035');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Jump Rope', 'Fitness', 7.990, 'A036');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Dumbbell Set', 'Fitness', 59.990, 'A037');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Protein Shaker', 'Fitness', 8.990, 'A038');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Kitchen Scale', 'Home', 19.990, 'A039');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Electric Kettle', 'Home', 29.990, 'A040');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Blender 1.5L', 'Home', 49.990, 'A041');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Toaster 2-Slice', 'Home', 24.990, 'A042');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Coffee Maker', 'Home', 59.990, 'A043');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Cutlery Set', 'Kitchen', 34.990, 'A044');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Non-stick Frying Pan', 'Kitchen', 29.990, 'A045');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Glassware Set', 'Kitchen', 39.990, 'A046');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Storage Containers', 'Kitchen', 19.990, 'A047');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Dish Rack', 'Kitchen', 14.990, 'A048');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Cleaning Spray', 'Home', 6.990, 'A049');
+INSERT INTO tb_product (name_product, category, unit_price, code) VALUES ('Microfiber Cloths', 'Home', 4.990, 'A050');
 
 Select * from tb_product

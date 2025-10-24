@@ -1,3 +1,6 @@
 /Data/data dummy generation.py
 /Data/data dummy generation excel.py
 *lock* ##to avoid tracking of excel files.
+config.properties
+/Data/issues/
+/Data/targets_z*.*
