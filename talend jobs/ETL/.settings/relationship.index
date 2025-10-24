@@ -1,0 +1,16 @@
+[ {
+  "baseItem" : {
+    "id" : "_7G1nkK6yEfCEUOLwA8Goew",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_8DEpgK62EfCEUOLwA8Goew",
+    "version" : "Latest",
+    "type" : "context"
+  }, {
+    "id" : "_cEkXcK60EfCEUOLwA8Goew - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+} ]

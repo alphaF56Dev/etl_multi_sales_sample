@@ -1,0 +1,50 @@
+{
+  "itemId" : "_7G1nkK6yEfCEUOLwA8Goew",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_8DEpgK62EfCEUOLwA8Goew",
+    "parameterList" : [ {
+      "id" : "_8FedRK62EfCEUOLwA8Goew",
+      "name" : "config"
+    }, {
+      "id" : "_rZmVwK96EfC7V6Ofjb7i1g",
+      "name" : "issue_path"
+    }, {
+      "id" : "_6Ss_kK-cEfC7V6Ofjb7i1g",
+      "name" : "pg_db_database"
+    }, {
+      "id" : "_8FedQK62EfCEUOLwA8Goew",
+      "name" : "pg_db_host"
+    }, {
+      "id" : "_8FedQa62EfCEUOLwA8Goew",
+      "name" : "pg_db_port"
+    }, {
+      "id" : "_8FedQ662EfCEUOLwA8Goew",
+      "name" : "pg_db_pw"
+    }, {
+      "id" : "_8FedQq62EfCEUOLwA8Goew",
+      "name" : "pg_db_user"
+    }, {
+      "id" : "_FaWiIK7cEfC1XsaoTF7skQ",
+      "name" : "sales_path"
+    }, {
+      "id" : "_ZT1OAK7cEfC1XsaoTF7skQ",
+      "name" : "ss_db_database"
+    }, {
+      "id" : "_sbjFkK63EfCEUOLwA8Goew",
+      "name" : "ss_db_host"
+    }, {
+      "id" : "_sbjFka63EfCEUOLwA8Goew",
+      "name" : "ss_db_port"
+    }, {
+      "id" : "_sbjFk663EfCEUOLwA8Goew",
+      "name" : "ss_db_pw"
+    }, {
+      "id" : "_sbjFkq63EfCEUOLwA8Goew",
+      "name" : "ss_db_user"
+    }, {
+      "id" : "_FaWiIa7cEfC1XsaoTF7skQ",
+      "name" : "targets_path"
+    } ]
+  } ]
+}
