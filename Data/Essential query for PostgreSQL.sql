@@ -18,7 +18,7 @@ CREATE TABLE tb_target(id_target serial,
 	period_target int, 
 	zone_target varchar(5), 
 	target float,
-	target_folio varchar(20),
+	target_folio varchar(20) unique, --adding field to identify duplicated easily duplications.
 	primary key (id_target));
 
 CREATE TABLE tb_sale_resume(id_resume serial, 
@@ -28,5 +28,3 @@ CREATE TABLE tb_sale_resume(id_resume serial,
 	updated_on timestamp DEFAULT now(),
 	period_goal int,
 	primary key(id_resume));
-
-Select count(*) from tb_sales
