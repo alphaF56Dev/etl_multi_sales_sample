@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_dHa2MLESEfCjQpRDSPi6jQ" name="target_template" id="_dGNVQLESEfCjQpRDSPi6jQ" dataPackage="_dHa2MbESEfCjQpRDSPi6jQ" Server="Localhost 127.0.0.1" FilePath="E:/Desarrollo/Proyectos ETL/ETL ventas Multifuente/Data/targets_per_zone.xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="Hoja1" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" selectAllSheets="true" sheetList="Hoja1:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_dHa2MbESEfCjQpRDSPi6jQ" name="default" dataManager="_dHa2MLESEfCjQpRDSPi6jQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_dHa2MrESEfCjQpRDSPi6jQ" properties="deleted&#xA;&#xA;true&#xA;&#xA;" id="_Z6n_gLEREfCjQpRDSPi6jQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CvbTILEwEfCjQpRDSPi6jQ" label="period_target" length="6" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CvbTIbEwEfCjQpRDSPi6jQ" label="zone_code" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_CvbTIrEwEfCjQpRDSPi6jQ" label="Redondeo" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

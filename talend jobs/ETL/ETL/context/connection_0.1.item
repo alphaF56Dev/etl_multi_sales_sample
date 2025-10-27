@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_8FbZ8K62EfCEUOLwA8Goew" confirmationNeeded="false" name="Default">
+  <contextParameter xmi:id="_8FedQK62EfCEUOLwA8Goew" comment="postgresql host" name="pg_db_host" prompt="pg_db_host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_8FedQa62EfCEUOLwA8Goew" comment="postgresql port" name="pg_db_port" prompt="pg_db_port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="0"/>
+  <contextParameter xmi:id="_8FedQq62EfCEUOLwA8Goew" comment="postgresql user" name="pg_db_user" prompt="pg_db_user?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_8FedQ662EfCEUOLwA8Goew" comment="postgresql pw" name="pg_db_pw" prompt="pg_db_pw?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_8FedRK62EfCEUOLwA8Goew" comment="file to save configuration data" name="config" prompt="config?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\Data\config.properties"/>
+  <contextParameter xmi:id="_sbjFkK63EfCEUOLwA8Goew" comment="sql server host" name="ss_db_host" prompt="ss_db_host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_sbjFka63EfCEUOLwA8Goew" comment="sql server port" name="ss_db_port" prompt="ss_db_port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="0"/>
+  <contextParameter xmi:id="_sbjFkq63EfCEUOLwA8Goew" comment="sql server user" name="ss_db_user" prompt="ss_db_user?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_sbjFk663EfCEUOLwA8Goew" comment="sql server pw" name="ss_db_pw" prompt="ss_db_pw?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_FaWiIK7cEfC1XsaoTF7skQ" comment="path for sales files to load" name="sales_path" prompt="sales_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\Data"/>
+  <contextParameter xmi:id="_FaWiIa7cEfC1XsaoTF7skQ" comment="path for target files to load" name="targets_path" prompt="targets_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_ZT1OAK7cEfC1XsaoTF7skQ" comment="sql server database" name="ss_db_database" prompt="ss_db_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_rZmVwK96EfC7V6Ofjb7i1g" comment="path for issue records" name="issue_path" prompt="issue_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_6Ss_kK-cEfC7V6Ofjb7i1g" comment="postgresql database" name="pg_db_database" prompt="pg_db_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+  <contextParameter xmi:id="_VXpEELEzEfCjQpRDSPi6jQ" comment="path for issue records in targets" name="targets_issue_path" prompt="targets_issue_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
+</talendfile:ContextType>
