@@ -26,5 +26,6 @@ CREATE TABLE tb_sale_resume(id_resume serial,
 	total_cover float,
 	target_completed BOOL,
 	updated_on timestamp DEFAULT now(),
-	period_goal int,
+	period_target int, --updating field name for a better context
+	target_folio varchar(20) unique, --adding new field to idetify better target resume
 	primary key(id_resume));
