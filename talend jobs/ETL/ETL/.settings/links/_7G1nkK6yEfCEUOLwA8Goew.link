@@ -43,6 +43,9 @@
       "id" : "_sbjFkq63EfCEUOLwA8Goew",
       "name" : "ss_db_user"
     }, {
+      "id" : "_VXpEELEzEfCjQpRDSPi6jQ",
+      "name" : "targets_issue_path"
+    }, {
       "id" : "_FaWiIa7cEfC1XsaoTF7skQ",
       "name" : "targets_path"
     } ]

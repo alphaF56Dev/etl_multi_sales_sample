@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
   <context confirmationNeeded="false" name="Default">
-    <contextParameter comment="file to save configuration data" name="config" prompt="config?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\Data\config.properties" internalId="_Revh4LOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="path for issue records" name="issue_path" prompt="issue_path?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh4bOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="postgresql database" name="pg_db_database" prompt="pg_db_database?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh4rOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="postgresql host" name="pg_db_host" prompt="pg_db_host?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh47OOEfCRW9laEiEn_w"/>
-    <contextParameter comment="postgresql port" name="pg_db_port" prompt="pg_db_port?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="0" internalId="_Revh5LOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="postgresql pw" name="pg_db_pw" prompt="pg_db_pw?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh5bOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="postgresql user" name="pg_db_user" prompt="pg_db_user?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh5rOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="path for sales files to load" name="sales_path" prompt="sales_path?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\Data" internalId="_Revh57OOEfCRW9laEiEn_w"/>
-    <contextParameter comment="sql server database" name="ss_db_database" prompt="ss_db_database?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh6LOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="sql server host" name="ss_db_host" prompt="ss_db_host?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh6bOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="sql server port" name="ss_db_port" prompt="ss_db_port?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="0" internalId="_Revh6rOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="sql server pw" name="ss_db_pw" prompt="ss_db_pw?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh67OOEfCRW9laEiEn_w"/>
-    <contextParameter comment="sql server user" name="ss_db_user" prompt="ss_db_user?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh7LOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="path for issue records in targets" name="targets_issue_path" prompt="targets_issue_path?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh7bOOEfCRW9laEiEn_w"/>
-    <contextParameter comment="path for target files to load" name="targets_path" prompt="targets_path?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_Revh7rOOEfCRW9laEiEn_w"/>
+    <contextParameter comment="file to save configuration data" name="config" prompt="config?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\Data\config.properties" internalId="_4QdZcLQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="path for issue records" name="issue_path" prompt="issue_path?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZcbQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="postgresql database" name="pg_db_database" prompt="pg_db_database?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZcrQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="postgresql host" name="pg_db_host" prompt="pg_db_host?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZc7QaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="postgresql port" name="pg_db_port" prompt="pg_db_port?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="0" internalId="_4QdZdLQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="postgresql pw" name="pg_db_pw" prompt="pg_db_pw?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZdbQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="postgresql user" name="pg_db_user" prompt="pg_db_user?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZdrQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="path for sales files to load" name="sales_path" prompt="sales_path?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\Data" internalId="_4QdZd7QaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="sql server database" name="ss_db_database" prompt="ss_db_database?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZeLQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="sql server host" name="ss_db_host" prompt="ss_db_host?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZebQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="sql server port" name="ss_db_port" prompt="ss_db_port?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="0" internalId="_4QdZerQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="sql server pw" name="ss_db_pw" prompt="ss_db_pw?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZe7QaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="sql server user" name="ss_db_user" prompt="ss_db_user?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZfLQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="path for issue records in targets" name="targets_issue_path" prompt="targets_issue_path?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZfbQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="path for target files to load" name="targets_path" prompt="targets_path?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZfrQaEfCnEYCeSyaNZg"/>
   </context>
   <parameters>
     <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
@@ -59,7 +59,7 @@
     <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:QoivEajtzX5GJzqYyntfX9uLdkUW0D8DNxoT15fy" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:uZuCjmmvXbH8KqtJUkTxK/mLr2pp6DFNEs20c0nW" show="false"/>
     <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
@@ -94,7 +94,7 @@
     <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:G9dHpqVCa1EiBinAUkhXCruGladxvfAOpoFsZ8fU" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:CimjS10RNCns5TD1xWhNCwzrgqrnJL9RNQ7/j9h5" show="false"/>
     <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
@@ -167,7 +167,7 @@
     <elementParameter field="TEXT" name="DBNAME" value="context.pg_db_database"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;"/>
     <elementParameter field="TEXT" name="USER" value="context.pg_db_user"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:7Rfz1t5XNF+qBAizYPolKt+GL05fDarQtuyJ9skSOWSMUtHgH8Au9PX/Cfk="/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:UJj0Ijwj29erhBfwIKm7oDzt+kmXjCIALTruYbTchUJrrN69EOAlFA8aJjA="/>
     <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
     <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
     <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
@@ -280,7 +280,7 @@
     <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:rTMQONMcEiQxIU+f7qtmC3/1HzcxoIAT2g2sspFj" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:Wey16lQKVu+j3rkVanBiHtcn9Ips+7w1YJvF5l2m" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE" value="tb_sales"/>
     <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
@@ -483,7 +483,7 @@
     <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:ZYtd5Wd3SyZzYOX7MoGNQrbWfg7KwHJi6MNEBJyj" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:r1hPVMSc8sShIl1/hYfGAUh/nzdPW1YCfp5170Ps" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE" value="&quot;tb_target&quot;"/>
     <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
@@ -530,8 +530,8 @@
     <elementParameter field="TEXT" name="TYPE" value="PostgreSQL" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:wb9WZeszVrZlf5UUZaKhBvBmiW+lT8JwSYbw7Lnv" show="false"/>
-    <elementParameter field="DBTABLE" name="TABLE" value="&quot;tb_sale_resume&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:k52J3UQAsF6i8BUajvlZOgI/nZ9Um8esvxvIh165" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;tb_sale_summary&quot;"/>
     <elementParameter field="CLOSED_LIST" name="TABLE_ACTION" value="CREATE_IF_NOT_EXISTS"/>
     <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="INSERT_OR_UPDATE"/>
     <elementParameter field="CHECK" name="USE_SPATIAL_OPTIONS" value="false"/>
