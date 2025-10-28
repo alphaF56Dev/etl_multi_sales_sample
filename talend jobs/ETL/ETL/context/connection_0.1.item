@@ -4,7 +4,7 @@
   <contextParameter xmi:id="_8FedQa62EfCEUOLwA8Goew" comment="postgresql port" name="pg_db_port" prompt="pg_db_port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="0"/>
   <contextParameter xmi:id="_8FedQq62EfCEUOLwA8Goew" comment="postgresql user" name="pg_db_user" prompt="pg_db_user?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
   <contextParameter xmi:id="_8FedQ662EfCEUOLwA8Goew" comment="postgresql pw" name="pg_db_pw" prompt="pg_db_pw?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
-  <contextParameter xmi:id="_8FedRK62EfCEUOLwA8Goew" comment="file to save configuration data" name="config" prompt="config?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\Data\config.properties"/>
+  <contextParameter xmi:id="_8FedRK62EfCEUOLwA8Goew" comment="file to save configuration data" name="config" prompt="config?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\talend jobs\config.properties"/>
   <contextParameter xmi:id="_sbjFkK63EfCEUOLwA8Goew" comment="sql server host" name="ss_db_host" prompt="ss_db_host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>
   <contextParameter xmi:id="_sbjFka63EfCEUOLwA8Goew" comment="sql server port" name="ss_db_port" prompt="ss_db_port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="0"/>
   <contextParameter xmi:id="_sbjFkq63EfCEUOLwA8Goew" comment="sql server user" name="ss_db_user" prompt="ss_db_user?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="dummy"/>

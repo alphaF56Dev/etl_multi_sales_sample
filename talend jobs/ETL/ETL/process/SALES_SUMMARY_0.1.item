@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
   <context confirmationNeeded="false" name="Default">
-    <contextParameter comment="file to save configuration data" name="config" prompt="config?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\Data\config.properties" internalId="_4QdZcLQaEfCnEYCeSyaNZg"/>
+    <contextParameter comment="file to save configuration data" name="config" prompt="config?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="E:\Desarrollo\Proyectos ETL\ETL ventas Multifuente\talend jobs\config.properties" internalId="_4QdZcLQaEfCnEYCeSyaNZg"/>
     <contextParameter comment="path for issue records" name="issue_path" prompt="issue_path?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZcbQaEfCnEYCeSyaNZg"/>
     <contextParameter comment="postgresql database" name="pg_db_database" prompt="pg_db_database?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZcrQaEfCnEYCeSyaNZg"/>
     <contextParameter comment="postgresql host" name="pg_db_host" prompt="pg_db_host?" promptNeeded="false" repositoryContextId="_8DEpgK62EfCEUOLwA8Goew" type="id_String" value="dummy" internalId="_4QdZc7QaEfCnEYCeSyaNZg"/>
@@ -59,7 +59,7 @@
     <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:uZuCjmmvXbH8KqtJUkTxK/mLr2pp6DFNEs20c0nW" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:pNvtqddtfSGXrG1RLxOR9ErnXEkIh9NEw2PyZRl2" show="false"/>
     <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
@@ -94,7 +94,7 @@
     <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:CimjS10RNCns5TD1xWhNCwzrgqrnJL9RNQ7/j9h5" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:FQE+Gsz1j4M4mg0roDjWaOO6FyYOPriRGGK6BOVG" show="false"/>
     <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
@@ -167,7 +167,7 @@
     <elementParameter field="TEXT" name="DBNAME" value="context.pg_db_database"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;"/>
     <elementParameter field="TEXT" name="USER" value="context.pg_db_user"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:UJj0Ijwj29erhBfwIKm7oDzt+kmXjCIALTruYbTchUJrrN69EOAlFA8aJjA="/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:MxaJPLl1ltTIc1v3N/5cfw98r4QF9RqBDBZHcc6sNxNt/pe/6x6OjpoNSao="/>
     <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
     <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
     <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
@@ -280,7 +280,7 @@
     <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:Wey16lQKVu+j3rkVanBiHtcn9Ips+7w1YJvF5l2m" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:HAyu07KpH095W4ebikP/66TLEoqsPjnPOxSgWPR6" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE" value="tb_sales"/>
     <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
@@ -483,7 +483,7 @@
     <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:r1hPVMSc8sShIl1/hYfGAUh/nzdPW1YCfp5170Ps" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:wtbMifb+MTVh1/dMuqbn0K30Gz2CMLltjAku0/iM" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE" value="&quot;tb_target&quot;"/>
     <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
@@ -530,7 +530,7 @@
     <elementParameter field="TEXT" name="TYPE" value="PostgreSQL" show="false"/>
     <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
-    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:k52J3UQAsF6i8BUajvlZOgI/nZ9Um8esvxvIh165" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:2BKQdHHhA5YsNXKSkqt3JmwRD4PnJHLzwM+0agax" show="false"/>
     <elementParameter field="DBTABLE" name="TABLE" value="&quot;tb_sale_summary&quot;"/>
     <elementParameter field="CLOSED_LIST" name="TABLE_ACTION" value="CREATE_IF_NOT_EXISTS"/>
     <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="INSERT_OR_UPDATE"/>
@@ -670,7 +670,7 @@
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentError1" show="false"/>
   </connection>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
@@ -686,7 +686,7 @@
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
   </subjob>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPostjob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
