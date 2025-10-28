@@ -1,0 +1,21 @@
+version: "3.8"
+
+services: 
+  postgres: 
+    image: postgres:13
+    container_name: elt_postgres
+    environment:
+      POSTGRES_USER: etl_user
+      POSTGRES_PASSWORD: pw_12345
+      POSTGRES_DB: warehouse_sales
+    ports: 
+      - "5432:5432"
+    volumes: 
+      - ./data:/data
+      - ./Data_structure.sql:/docker-entrypoint-initdb.d/init.sql
+
+  adminer:
+    image: adminer
+    container_name: etl_admin
+    ports:
+      - "8080:8080"

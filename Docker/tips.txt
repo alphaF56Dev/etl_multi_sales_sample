@@ -1,0 +1,22 @@
+--**********Commands to validate if database in docker is working correct.
+--Next commands must be run on postgres container in "exec" tab
+
+##fisrt command
+su postgres ## to change a user postgres
+
+##command to validate if postgres server is up
+psql -h 127.0.1 -p 5432 -U <user_db> -d <database_name>
+
+##command to list databases
+psql -U <user_db> -l ##Good if you see your database defined
+
+##command to connect to our database
+psql -U <user_db> -d <database_name> ##if the connection is success you will see the current user indicator change for the database name
+
+please notice that every part which is between < and > you must spxify your own data
+
+--********** Commands tips for docker
+--Next commands must be run in our physical computer
+
+docker-compose down -v #command to clean volumen 
+docker-compose up --build -d ##command to reload since zero our container
