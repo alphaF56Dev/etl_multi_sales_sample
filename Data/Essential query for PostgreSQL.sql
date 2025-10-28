@@ -21,11 +21,11 @@ CREATE TABLE tb_target(id_target serial,
 	target_folio varchar(20) unique, --adding field to identify duplicated easily duplications.
 	primary key (id_target));
 
-CREATE TABLE tb_sale_resume(id_resume serial, 
+CREATE TABLE tb_sale_summary(id_summary serial, --updating field name for a better context
 	zone_code varchar(5),
 	total_cover float,
 	target_completed BOOL,
 	updated_on timestamp DEFAULT now(),
 	period_target int, --updating field name for a better context
 	target_folio varchar(20) unique, --adding new field to idetify better target resume
-	primary key(id_resume));
+	primary key(id_summary)); 
