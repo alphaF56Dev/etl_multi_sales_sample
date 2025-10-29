@@ -41,3 +41,5 @@ Inside of each job there is next path .../<job>/etl/<job_name>_0_1/contexts wher
 To run any job you only need to execute one of those file which you can find them inside of each job folder.
 * <JOB_BAME>.bat ##for windows
 * <JOB_NAME>.sh  ##for linux
+
+The objective of this project is only to share a few of my experience with ETL process and expose my knowledge with different technologies I have learned.
